@@ -19,7 +19,7 @@ Scalekit provides auth and actions on behalf of users, with 1,100+ connectors an
 <p align="center">
   <a href="https://www.npmjs.com/package/@scalekit-sdk/node"><img src="https://img.shields.io/npm/v/@scalekit-sdk/node.svg" alt="npm version"></a>
   <a href="https://github.com/scalekit-inc/scalekit-cognito-sso/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="License: MIT"></a>
-  <a href="https://docs.scalekit.com/integrations/aws-cognito"><img src="https://img.shields.io/badge/docs-AWS%20Integration-blue" alt="AWS Integration Guide"></a>
+  <a href="https://docs.scalekit.com/guides/integrations/auth-systems/aws-cognito/"><img src="https://img.shields.io/badge/docs-AWS%20Integration-blue" alt="AWS Integration Guide"></a>
 </p>
 
 <p align="center">
@@ -64,8 +64,8 @@ Scalekit provides auth and actions on behalf of users, with 1,100+ connectors an
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/saif-at-scalekit/cognito-scalekit.git
-cd cognito-scalekit
+git clone https://github.com/scalekit-inc/scalekit-cognito-sso.git
+cd scalekit-cognito-sso
 ```
 
 ### 2. Install dependencies
@@ -188,7 +188,7 @@ Before deploying to production:
 
   - 📚 [Scalekit Documentation](https://docs.scalekit.com)
   - 🔧 [API Reference](https://docs.scalekit.com/apis/)
-  - 🚀 [Full Stack Auth Quickstart](https://docs.scalekit.com/fsa/quickstart/)
+  - 🚀 [Full Stack Auth Quickstart](https://docs.scalekit.com/authenticate/fsa/quickstart/)
   - 💬 [Community Examples](https://github.com/orgs/scalekit-developers/repositories)
   - ⚡ [AWS Cognito Documentation](https://docs.aws.amazon.com/cognito/)
   - 🔗 [OpenID Connect Specification](https://openid.net/connect/)
